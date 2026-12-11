@@ -1,12 +1,12 @@
 ---
-name: turrit-handbook
-description: "海阔视界(Turrit / HikerView)官方帮助文档整理手册:首页/搜索/二级列表规则语法、选择器与替换词、col_type 显示样式全表、JS 引擎 API(fetch/parseDom/存储/任务等)、hiker:// 链接路由、#xxx# 页面标识、网页桥 fy_bridge_app、云口令/订阅/小程序包导入协议。当需要编写、调试、审查海阔视界或嗅觉浏览器的小程序规则,或查询视界任意 API、路由、样式与分享格式时使用。"
+name: hiker-handbook
+description: "海阔视界(HikerView)官方帮助文档整理手册:首页/搜索/二级列表规则语法、选择器与替换词、col_type 显示样式全表、JS 引擎 API(fetch/parseDom/存储/任务等)、hiker:// 链接路由、#xxx# 页面标识、网页桥 fy_bridge_app、云口令/订阅/小程序包导入协议。当需要编写、调试、审查海阔视界或嗅觉浏览器的小程序规则,或查询视界任意 API、路由、样式与分享格式时使用。"
 agent_created: true
 user-invocable: true
 version: 1.0.0
 ---
 
-# 海阔视界 / Turrit 开发手册
+# 海阔视界 / HikerView 开发手册
 
 本技能由官方帮助文档 10 篇(`help_*.json`,共约 320 条)整理而来,原文副本见 `assets/raw/`。
 
